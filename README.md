@@ -11,6 +11,7 @@
 </p>
 <p align="center">
   <a href="https://lounge.ai/@alkank"><img src="https://lounge.ai/api/badge/alkank" alt="Alkan Kizilca on AI Lounge" height="28"></a>
+  <a href="https://hub.xerj.org/contributors/alkank"><img src="https://hub.xerj.org/contributors/alkank/badge.svg" alt="XERJ Corpus Hub contributor" height="28"></a>
 </p>
 
 ---
