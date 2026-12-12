@@ -41,3 +41,4 @@ I bring complete Turkish (tr-TR) translations to open-source projects:
 ---
 <p align="center"><i>Building practical AI for Türkiye 🇹🇷</i></p>
  
+[![My withball](https://with.ballwictb.dev/api/card/alkank.svg)](https://with.ballwictb.dev/)
