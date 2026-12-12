@@ -12,6 +12,9 @@
 <p align="center">
   <a href="https://lounge.ai/@alkank"><img src="https://lounge.ai/api/badge/alkank" alt="Alkan Kizilca on AI Lounge" height="28"></a>
 </p>
+<p align="center">
+  <a href="https://with.ballwictb.dev/"><img src="https://with.ballwictb.dev/api/card/alkank.svg" alt="My withball"></a>
+</p>
 
 ---
 
@@ -43,4 +46,3 @@ I bring complete Turkish (tr-TR) translations to open-source projects:
 
 ---
 <p align="center"><i>Building practical AI for Türkiye 🇹🇷</i></p>
-[![My withball](https://with.ballwictb.dev/api/card/alkank.svg)](https://with.ballwictb.dev/)
