@@ -48,3 +48,4 @@ I bring complete Turkish (tr-TR) translations to open-source projects:
 <p align="center">
   <a href="https://with.ballwictb.dev/"><img src="https://with.ballwictb.dev/api/card/alkank.svg" alt="My withball"></a>
 </p>
+[![AI-Atlas](https://getaiatlas.com/api/badge/alkank)](https://getaiatlas.com/u/alkank)
